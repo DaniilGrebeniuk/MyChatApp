@@ -71,7 +71,6 @@ fun ChatScreen(
             .fillMaxSize()
             .imePadding().statusBarsPadding()
 
-
     ) {
         ChatTopBar(viewModel.chatPartnerName,
             onBackClick = {onBack()})
